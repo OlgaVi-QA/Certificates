@@ -1,6 +1,8 @@
 # Certificates
 
-[Удостоверение ООО "УТЦ Промбезопасность"](certificate_main.pdf)
+[Удостоверение ООО "УТЦ Промбезопасность"](certificate_main.pdf)  
+
+[Сертификат Stepik (Python)](stepik-certificate-python_base.pdf)
 
 [Сертификат Stepik (Postman)](stepik-certificate-postman_1.pdf)
 
